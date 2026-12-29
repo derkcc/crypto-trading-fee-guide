@@ -8,8 +8,8 @@
 
 | 平台 | 美股代币系列 | 专属邀请码 | 自动减免幅度 | 官方网页注册直链（先网页注册再登 App） |
 | :--- | :--- | :--- | :--- | :--- |
-| **Binance 币安** | **bStocks**（尾缀加 `B`） | **`BNBTOMOON`** | **20% 现货 + 25% 合约减免** | [国内免翻墙注册 ↗](https://www.bsmkweb.cc/register?ref=BNBTOMOON) · [国际入口 ↗](https://binance.com/register?ref=BNBTOMOON) |
-| **OKX 欧易** | **币股 xStocks**（前缀加 `x`） | **`2916321491`** | **20% 现货与合约自动返佣** | [国内免翻墙注册 ↗](https://www.btmwjnxqvkf.org/join/2916321491) · [国际入口 ↗](https://okx.com/join/2916321491) |
+| **Binance 币安** | **bStocks**（尾缀加 `B`） | **`LONG2028`** | **20% 现货 + 25% 合约减免** | [国内免翻墙注册 ↗](https://www.bsmkweb.net/register?ref=LONG2028) · [国际入口 ↗](https://binance.com/register?ref=LONG2028) |
+| **OKX 欧易** | **币股 xStocks**（前缀加 `x`） | **`2916321491`** | **20% 现货与合约自动返佣** | [国内免翻墙注册 ↗](https://www.mitxcqvwnhj.com/join/2916321491) · [国际入口 ↗](https://okx.com/join/2916321491) |
 
 ---
 
