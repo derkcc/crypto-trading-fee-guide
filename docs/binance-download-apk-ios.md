@@ -8,8 +8,8 @@
 
 | 平台 | 专属自动减免码 | 减免权益 | 第一步：先网页注册锁死返佣 | 第二步：官方客户端下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Binance 币安** | **`BNBTOMOON`** | **20% 现货 + 25% 合约手续费减免** | [国内免翻墙注册 ↗](https://www.bsmkweb.cc/register?ref=BNBTOMOON) · [国际注册 ↗](https://binance.com/register?ref=BNBTOMOON) | [安卓官方 APK 直链下载 ↗](https://download.bsmkweb.cc/pack/BNApp_F0002058.apk?utm_medium=web_share_copy) |
-| **OKX 欧易** | **`2916321491`** | **20% 现货与合约自动返佣 + 新户盲盒** | [国内免翻墙注册 ↗](https://www.btmwjnxqvkf.org/join/2916321491) · [国际注册 ↗](https://okx.com/join/2916321491) | 注册完成后按页面底部官方图标获取 |
+| **Binance 币安** | **`LONG2028`** | **20% 现货 + 25% 合约手续费减免** | [国内免翻墙注册 ↗](https://www.bsmkweb.net/register?ref=LONG2028) · [国际注册 ↗](https://binance.com/register?ref=LONG2028) | [安卓官方 APK 直链下载 ↗](https://download.bsmkweb.cc/pack/BNApp_F0002058.apk?utm_medium=web_share_copy) |
+| **OKX 欧易** | **`2916321491`** | **20% 现货与合约自动返佣 + 新户盲盒** | [国内免翻墙注册 ↗](https://www.mitxcqvwnhj.com/join/2916321491) · [国际注册 ↗](https://okx.com/join/2916321491) | 注册完成后按页面底部官方图标获取 |
 
 *(已有币安/欧易老账号的用户，可在币安 Web3 钱包绑码 **`QPEL92IO`** 享 9 折，在 OKX Web3 钱包绑码 **`DEREKCK`**。)*
 
